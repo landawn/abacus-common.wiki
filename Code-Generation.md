@@ -1,4 +1,4 @@
-It's easy to generate tens, even hundreds of lines of pretty-formatted entity class with couple of lines of codes. Here is a simple sample: ([Account.java](https://github.com/landawn/AbacusUtil/blob/master/docs/Account.java))
+It's easy to generate tens, even hundreds of lines of pretty-formatted entity class with couple of lines of codes. Here is a simple sample: ([Account.java](https://github.com/landawn/abacus-util/blob/master/docs/Account.java))
 
 ```java
 // 1, Productivity: generate tens, even hundreds of lines of code by couple of lines of codes in one minute.

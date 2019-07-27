@@ -1,4 +1,4 @@
-Partitioning/Distribution is supported by the SliceSelector and DataSourceSelector and integrated with SQLExecutor. Here are the steps to implement it by AbacusUtil:
+Partitioning/Distribution is supported by the SliceSelector and DataSourceSelector and integrated with SQLExecutor. Here are the steps to implement it by abacus-util:
 
 * Define the logic for table partitioning and data source distribution by implementing SliceSelector and DataSourceSelector.
 * Configure the implementation classes in data source xml file by schema DataSource.xsd

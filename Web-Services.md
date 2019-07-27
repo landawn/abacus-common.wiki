@@ -1,4 +1,4 @@
-With KISS principle in mind, AbacusUtil focus on the rapid web service development for data/logic transfer among servers/clients. (It's recommended to call the service by url: endpoint url + "/" + operation name and define the error code in the response DTOs, instead of identifying call by Http Method or use Http status for application error). Here are the steps to develop web services with AbacusUtil:
+With KISS principle in mind, abacus-util focus on the rapid web service development for data/logic transfer among servers/clients. (It's recommended to call the service by url: endpoint url + "/" + operation name and define the error code in the response DTOs, instead of identifying call by Http Method or use Http status for application error). Here are the steps to develop web services with abacus-util:
 
 * **Step 1: Design the interface for your web service and DTOs(Request/Response objects): (which can be generated with (sample) xml. Refer to scheam)**
 ```java

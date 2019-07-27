@@ -1,5 +1,5 @@
 * [How to Learn/Use the APIs correctly and efficiently](How-to-Learn-Use-the-APIs-correctly-and-efficiently)
-* [Programming in RDBMS with Jdbc/PreparedQuery/SQLExecutor/Mapper/Dao](https://github.com/landawn/AbacusUtil/wiki/Programming-in-RDBMS-with-Jdbc,-Dao,-PreparedQuery-and-SQLExecutor-Mapper
+* [Programming in RDBMS with Jdbc/PreparedQuery/SQLExecutor/Mapper/Dao](https://github.com/landawn/abacus-util/wiki/Programming-in-RDBMS-with-Jdbc,-Dao,-PreparedQuery-and-SQLExecutor-Mapper
 )
 * [JSON/XML Parser](JSON-XML-Parser)
 * [SQLite Executor](SQLite-Executor)

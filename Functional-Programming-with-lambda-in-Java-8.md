@@ -2,14 +2,14 @@ Here are some very good tutorials and a simple sample:
 https://leanpub.com/whatsnewinjava8/read 
 Understanding Java 8 Stream Performance from Maurice Naftalin 
 When to use parallel streams and Java Doc 
-Extra features supported by AbacusUtil:
+Extra features supported by abacus-util:
 
 Stream is supported for primitive type except boolean: CharStream, ByteStream, ShortStream, IntStream, LongStream, FloatStream, DoubleStream and Stream.
 More convenient APIs are provided by: Collectors and Stream
 Integrated with different data structures: DataSet, Multimap, Multiset and primitive list.
 Faster Java8 stream implementation for array/collection. Here is the performance test result: stream_performance_test_result.txt by below code:
 
-With the support of Lambda/Stream and DataSet, AbacusUtil provides a set of VERY POWERFUL APIs to process/analyze data.
+With the support of Lambda/Stream and DataSet, abacus-util provides a set of VERY POWERFUL APIs to process/analyze data.
 
 ```java
 Stream.of("abc", "123", "ab123").filter(str -> str.startsWith("a")).forEach(N::println);

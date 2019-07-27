@@ -1,4 +1,4 @@
-SQLBuilder is one of the fantastic parts in AbacusUtil. Writing and maintaining mass of SQL statements in String used to be a big trouble in the development of a lot of backend applications. SQLBuild turns it into a pleasure to write much more readable/maintainable SQL with the concise APIs. Let's experience it by a few of examples:
+SQLBuilder is one of the fantastic parts in abacus-util. Writing and maintaining mass of SQL statements in String used to be a big trouble in the development of a lot of backend applications. SQLBuild turns it into a pleasure to write much more readable/maintainable SQL with the concise APIs. Let's experience it by a few of examples:
 ```java
 String sql = E.select("id", "firstName", "lastName").from("account").where(L.eq("id", 1)).sql();
 // sql: SELECT id AS "id", first_name AS "firstName", last_name AS "lastName" FROM account WHERE id = 1

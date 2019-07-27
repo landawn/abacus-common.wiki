@@ -1,4 +1,4 @@
-JSONParser/XMLParser is one of the core parts in AbacusUtil. It provides the high performance APIs for the general data transfer among servers/clients and conversion among different types. AbacusUtil also provides the wrappers for Jackson, Fastjson, Gson, Kryo, [ObjectMapper](https://static.javadoc.io/com.landawn/abacus-util-all/1.2.7/com/landawn/abacus/parser/ObjectMapper.html) with integrated and concise APIs. Here is a simple sample:
+JSONParser/XMLParser is one of the core parts in abacus-util. It provides the high performance APIs for the general data transfer among servers/clients and conversion among different types. abacus-util also provides the wrappers for Jackson, Fastjson, Gson, Kryo, [ObjectMapper](https://static.javadoc.io/com.landawn/abacus-util-all/1.2.7/com/landawn/abacus/parser/ObjectMapper.html) with integrated and concise APIs. Here is a simple sample:
 
 ```java
 public void test_xmlParser() {

@@ -49,7 +49,7 @@ CREATE TABLE Account(
     PRIMARY KEY (id)
 ) ENGINE=InnoDB AUTO_INCREMENT=100000000 DEFAULT CHARSET=utf8;
 ```
-All of them are good naming policies and supported in AbacusUtil. However, we recommend "lower case with underscore" more than other two policies(Maybe, just because of personal experiences).
+All of them are good naming policies and supported in abacus-util. However, we recommend "lower case with underscore" more than other two policies(Maybe, just because of personal experiences).
 
 Here is also a bad example:
 ```sql

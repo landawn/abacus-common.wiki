@@ -1,6 +1,6 @@
-SQLExecutor is a general sql/jdbc utility class. Insert/batchInsert/update/batchUpdate/delete/query and parameterized SQL with "?" or named parameters are supported very well. As one of the core functions provided by AbacusUtil. SQLExecutor is simple, fast and easy to use with the concise APIs. Here is the CRUD(create/read/update/delete) sample, comparing to the implementations by Jdbc, Spring JdbcTemplate, myBatis(iBatis), Hibernate and JPA:
+SQLExecutor is a general sql/jdbc utility class. Insert/batchInsert/update/batchUpdate/delete/query and parameterized SQL with "?" or named parameters are supported very well. As one of the core functions provided by abacus-util. SQLExecutor is simple, fast and easy to use with the concise APIs. Here is the CRUD(create/read/update/delete) sample, comparing to the implementations by Jdbc, Spring JdbcTemplate, myBatis(iBatis), Hibernate and JPA:
 
-* **CURD by SQLExecutor provided by AbacusUtil: (See [JdbcUtil](JdbcUtil-and-CSVUtil) about how to create DataSource for SQLExecutor)**
+* **CURD by SQLExecutor provided by abacus-util: (See [JdbcUtil](JdbcUtil-and-CSVUtil) about how to create DataSource for SQLExecutor)**
 
 ```java
 public void test_crudBySQLExecutor() {
@@ -8,7 +8,7 @@ public void test_crudBySQLExecutor() {
 
     // create
     String sql_insert = NE.insert(GUI, FIRST_NAME, LAST_NAME, LAST_UPDATE_TIME, CREATE_TIME).into(Account.class).sql();
-    sqlExecutor.insert(sql_insert, account); // About how to initialize a SQLExecutor instance, refer to SQLExecutorTest.java in HelloAbacusUtil.
+    sqlExecutor.insert(sql_insert, account); // About how to initialize a SQLExecutor instance, refer to SQLExecutorTest.java in Helloabacus-util.
 
     // read
     String sql_selectByGUI = NE.selectFrom(Account.class, N.asSet(DEVICES)).where(L.eq(GUI, L.QME)).sql();

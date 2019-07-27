@@ -1,1 +1,1 @@
-![](https://github.com/landawn/AbacusUtil/blob/master/docs/hello_jdbc.gif)
+![](https://github.com/landawn/abacus-util/blob/master/docs/hello_jdbc.gif)

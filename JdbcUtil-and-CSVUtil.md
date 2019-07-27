@@ -1,6 +1,6 @@
 JdbcUtil/CSVUtil provides the methods to create data source (manager), prepare/execute statement, import/export data with (CSV/JSON) format...:
 
-* **create data source (manager) with xml configuration. Here is the schema: [DataSource.xsd](https://github.com/landawn/AbacusUtil/blob/master/docs/DataSource.xsd)**
+* **create data source (manager) with xml configuration. Here is the schema: [DataSource.xsd](https://github.com/landawn/abacus-util/blob/master/docs/DataSource.xsd)**
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 
