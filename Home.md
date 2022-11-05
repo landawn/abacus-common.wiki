@@ -1,6 +1,6 @@
 # User Guide
 
-abacus-util is a general programming library/framework in Java. It's simple, powerful and easy to use with concise APIs. To provide the unmatchable programming experiences and high performance solutions, We think the API design and implementation again and again. First, let's take a quick look:
+abacus-common is a general programming library/framework in Java. It's simple, powerful and easy to use with concise APIs. To provide the unmatchable programming experiences and high performance solutions, We think the API design and implementation again and again. First, let's take a quick look:
 
 * **Most daily used methods: range/repeat/concat/stringOf/valueOf/as/...**
 ```java
@@ -9,23 +9,12 @@ int[] b = Array.rangeClosed(3, 7);
 int[] c = N.concat(a, b);
 String str = N.stringOf(c);
 N.println(str); // [1, 2, 3, 4, 5, 6, 7]
-int[] d = N.valueOf(int[].class, str);
+int[] d = N.valueOf(str, int[].class);
 assertTrue(N.equals(c, d));
 
 List<String> list = N.asList("abc", "1", "2", "3");
 Map<String, Integer> map = N.asMap("a", 1, "b", 2, "c", 3);
 ImmutableSet<String> set = ImmutableSet.of("abc", "1", "2", "3");
-```
-* **Primitive List/Seq:**
-```java
-double avg = IntList.random(10).distinct().average().get();
-
-Map<Integer, String> map = Seq.of("a", "b", "c").toMap(e -> e.hashCode(), e -> String.valueOf(e));
-
-List<String> list = N.asList("a", "b", "c");
-
-// Seq provides the extra most daily used and functional API for Collection.
-Seq.of(list).flatMap(e -> N.repeat(e, 3)).forEach(Fn.println());
 ```
 
 * **Lambda/Stream/Functional programming...**
